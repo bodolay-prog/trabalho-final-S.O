@@ -28,4 +28,4 @@ python sim.py
  
 ## Declaração de uso de IA
  
-_(preencher: ferramentas usadas, etapas e como a equipe revisou o resultado)_
+ClaudeIA foi usado para estudo e revisão do código.
