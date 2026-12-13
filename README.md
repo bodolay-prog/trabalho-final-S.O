@@ -5,9 +5,27 @@ Componentes de equipe:
 - Pedro Felipe
 - Matheus Rodrigues
 
-Trabalho vem mostrar uma simulação de Inversõa de prioridade e a solução por meio de Herença de Prioridade.
+## Sobre o trabalho
+ 
+Simulação em tempo discreto de uma **inversão de prioridade**, o problema que causou os reinícios da sonda Mars Pathfinder em 1997, e de sua solução, a **herança de prioridade**.
+ 
+Tópicos da disciplina que fundamentam o tema:
+- **Gerenciamento de Processos:** escalonamento preemptivo por prioridade.
+- **Impasses:** exclusão mútua, locks e espera por recurso.
 
-##
-Tempo discreto: cada operação 'c' (CPU) dura 1 tick.
-Uso: python sim.py
-##
+ 
+## Como executar
+ 
+Requisito: Python 3.8 ou superior. Não há bibliotecas externas.
+ 
+```bash
+python sim.py
+```
+
+## Limitações
+ 
+É um modelo simplificado: não usa threads reais, não há interrupções e a preempção só ocorre entre operações. A herança de prioridade resolve a inversão de prioridade, mas não resolve deadlock.
+ 
+## Declaração de uso de IA
+ 
+_(preencher: ferramentas usadas, etapas e como a equipe revisou o resultado)_
