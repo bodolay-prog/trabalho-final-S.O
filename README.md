@@ -18,8 +18,13 @@ Tópicos da disciplina que fundamentam o tema:
  
 Requisito: Python 3.8 ou superior. Não há bibliotecas externas.
  
+
+ Compara, em muitas rodadas, o bloqueio de H sem e com herança de prioridade.
+ Uso: python sim_aleatoria.py [semente] [rodadas]
+ Exemplo:
+ 
 ```bash
-python sim.py
+ python sim_aleatoria.py 42 1000
 ```
 
 ## Limitações
